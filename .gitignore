@@ -1,0 +1,12 @@
+# Project-specific configuration and data
+config.json
+excel_exports/
+*.xlsx
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.pyc
+.venv/

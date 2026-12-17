@@ -1,0 +1,55 @@
+{
+  "project_name": "Example Project",
+  "excel_folder": "excel_exports",
+  "db_path": "qc.db",
+
+  "record_types": [
+    {"prefix": "QIC-", "type": "QIC", "label": "Checklists",          "kind": "checklist", "done_status": "Completed"},
+    {"prefix": "WIR-", "type": "WIR", "label": "Inspection requests", "kind": "task",      "done_status": "Approved"},
+    {"prefix": "MIR-", "type": "MIR", "label": "Material reports",    "kind": "checklist", "done_status": "Completed"},
+    {"prefix": "TA-",  "type": "TA",  "label": "Quality tasks",       "kind": "task",      "done_status": "Approved"},
+    {"prefix": "NCR-", "type": "NCR", "label": "Non-conformances",    "kind": "task",      "done_status": "Approved"}
+  ],
+
+  "columns": {
+    "number":             ["No."],
+    "status":             ["Status"],
+    "workflow":           ["Workflow", "Checklist"],
+    "work_package":       ["Work package", "Work Package"],
+    "area_form":          ["Area"],
+    "area_form_2":        ["Area2"],
+    "area_system":        ["Project area"],
+    "reference":          ["Drawing", "Structure number", "Road number"],
+    "chainage":           ["Chainage"],
+    "works_performed_by": ["Works performed by"],
+    "records_status":     ["Records received"],
+    "records_comment":    ["Records received (Comment)"],
+    "description":        ["Subject", "Description", "Title"],
+    "responsible":        ["Responsible", "Responsible person", "Assigned to"],
+    "inspection_date":    ["Inspection date & time", "Inspection date"],
+    "created_by":         ["Created by", "Created By"],
+    "created_date":       ["Date created", "Date Created"],
+    "modified_by":        ["Modified by"],
+    "modified_date":      ["Date modified"],
+    "linked_tasks":       ["Linked tasks", "Linked to"]
+  },
+
+  "records_label": "Records",
+  "records_done_value": "YES",
+  "records_values": {
+    "YES":           "#2E7D32",
+    "On-going":      "#F57C00",
+    "Documentation": "#1565C0",
+    "NCR":           "#EF5350",
+    "N/A":           "#9E9E9E",
+    "No":            "#B71C1C"
+  },
+
+  "areas": {
+    "01_North":        ["area 1 - north", "01_north", "01 north dayzone"],
+    "02_North_tunnel": ["area 2 - north tunnel", "02_north tunnel"],
+    "03_Bridge":       ["area 3 - bridge", "03_bridge"],
+    "04_South_tunnel": ["area 4 - south tunnel", "04_south tunnel"],
+    "05_South":        ["area 5 - south", "05_south", "05 south dayzone"]
+  }
+}
